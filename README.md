@@ -1,1 +1,1 @@
-<center>CODE 200</center>
+# code-200-studio
